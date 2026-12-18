@@ -1,9 +1,10 @@
-streamlit
-matplotlib
-numpy
-pandas
-scipy
-seaborn
-scikit-learn
-statsmodels
+유선형
+매트플롯립
+너피
+판다
+공상 과학
+바다에서 태어난
+스키킷 learn
+통계 모델
 openpyxl==3.1.5
+plotly
